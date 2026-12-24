@@ -1,0 +1,6 @@
+# Thème clair bleu marine / bleu / gris
+[theme]
+base = "light"
+primaryColor = "#3b6ea5"
+textColor = "#1f2a44"
+secondaryBackgroundColor = "#eef2f7"

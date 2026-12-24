@@ -1,0 +1,1057 @@
+{
+  "metriques": {
+    "entreprises": 10,
+    "rapports_verifies": 8,
+    "rapports_verifies_pct": 80.0
+  },
+  "rapports": [
+    {
+      "entreprise": "Nokia",
+      "comptes": {
+        "positive": 17,
+        "negative": 0,
+        "neutral": 3
+      },
+      "score": 0.85,
+      "phrases": [
+        {
+          "sentence": "HELSINKI ( AFX ) - Shares closed higher , led by Nokia after it announced plans to team up with Sanyo to manufacture 3G handsets , and by Nokian Tyres after its fourth-quarter earnings report beat analysts ' expectations , dealers said .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The agreement strengthens our long-term partnership with Nokia Siemens Networks .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Within the framework of the partnership , Nokia Siemens Networks has signed an initial framework purchase agreement with Sitronics subsidiary , JSC Mikron , which is the largest manufacturer and exporter of microelectronic components in Russia .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Shares of Nokia Corp. rose Thursday after the cell phone maker said its third-quarter earnings almost doubled and its share of the global handset market increased .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Nokia also noted the average selling price of handsets declined during the period , though its mobile phone profit margin rose to more than 22 percent from 13 percent in the year-ago quarter .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Nokia Multimedia 's net sales totaled EUR 5.7 bn , up 45 % from the corresponding period in 2005 .",
+          "label": "positive"
+        },
+        {
+          "sentence": "TietoEnator itself uses Nokia 's Intellisync Mobile Suite 's wireless email , calendar , and device management capabilities , and the company will now extend these services to its customers .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Nokia - the world 's largest mobile phone manufacturer - and China Postel - China 's largest mobile phone distributor - have a long-standing partnership that continues to grow stronger over time .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Nokia Messaging 1.1 enables customers to receive e-mails from up to 10 e-mail accounts on their mobile phone supporting all POP or IMAP e-mail services .",
+          "label": "positive"
+        },
+        {
+          "sentence": "- BEIJING XFN-ASIA - Hong Kong-listed Standard Chartered Bank said it has signed a China mobile phone dealer financing agreement with Nokia , making it the first foreign bank to offer financing to the country 's small and medium enterprise -LR",
+          "label": "positive"
+        },
+        {
+          "sentence": "With the launch of new 3G handsets , Nokia aims to become the winner in China 's 3G market as it did in the 2G market .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` These tests are part of a larger campaign which includes various customer trials and demonstrations to make LTE on 800 MHz commercially viable by this summer , '' Nokia Siemens head of LTE business line , Reino Tammela , said .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",
+          "label": "positive"
+        },
+        {
+          "sentence": "LONDON MarketWatch -- Nokia nok said it 's won a five-year services contract to run Hutchison Essar 's network operations in nine locations in India .",
+          "label": "positive"
+        },
+        {
+          "sentence": "A portion , $ 12.5 million , will be recorded as part of its winnings in a prior patent dispute with Finnish phone maker Nokia Oyj .",
+          "label": "positive"
+        },
+        {
+          "sentence": "According to Nordic financial group Nordea 's analyst Sami Sarkamies , this makes Nokia 's portfolio competitive again .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Meanwhile , Nokia said that it will be able to deliver a complete range of services from deployment operations to consulting and integration to managed services as a result of the buyout .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Nokia controls more than 50 percent of phone sales in India and Africa , and has a strong prosition on most other emerging markets .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Nokia will provide Indosat turnkey services , including civil works , network planning , implementation and integration of a WCDMA 3G-HSPA network .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Sony Ericsson and Nokia dominated the list of best-selling handsets with five models each .",
+          "label": "positive"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Les actions de Nokia ont progressé en clôture, soutenues par des annonces positives concernant des partenariats et des résultats financiers.",
+          "Nokia a annoncé des résultats trimestriels encourageants, avec une augmentation de son bénéfice par action et une hausse de sa part de marché.",
+          "Nokia a renforcé son partenariat avec Sanyo pour la production de téléphones 3G, et a étendu ses services aux clients avec TietoEnator."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Nokia a annoncé des résultats financiers encourageants",
+          "Nokia renforce son partenariat avec Sanyo pour la production de téléphones 3G",
+          "Nokia étend ses services aux clients avec TietoEnator"
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Finnair",
+      "comptes": {
+        "positive": 13,
+        "negative": 0,
+        "neutral": 7
+      },
+      "score": 0.65,
+      "phrases": [
+        {
+          "sentence": "Section : Regional News - The demand in Finnair 's Asian traffic , measured in passenger kilometers , was up 34.9 % in August compare to last year .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` We reached agreement with the union that flights will continue as normal , '' Finnair spokesman Usko Maatta said .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` Our customers now have the chance to make bookings for all the services they want at one location , '' said Mikko Tuomainen , in-charge of Finnair 's Internet ( sales ) .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finland 's national carrier Finnair PLC carried a record 8.5 million passengers in 2005 , an increase of 4.5 percent on the previous year , the airline reported Tuesday .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finnair PLC carried a record 8.8 million passengers in 2006 , an increase of 3.5 percent on the previous year , the Finnish national carrier reported Tuesday .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` Last year , Finnair recorded a 32.6-percent growth on the Asian sector , carrying more than 1.10 million passengers between the two continents . ''",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finnish airline Finnair has won a deal with the UK public sector to be the official airline for flights from London Heathrow to Osaka in Japan , as well as flights between Manchester in the UK and Helsinki in Finland .",
+          "label": "positive"
+        },
+        {
+          "sentence": "According to Finnair Technical Services , the measure is above all due to the employment situation .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "According to Tyrv+ñinen 's estimation , Japan is a very essential location in terms of Finnair 's Asian strategy .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "This is the first time Finnair has been awarded an agreement with the UK government .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Vehvilainen , who is currently the chief operating officer at Nokia Siemens Networks , will join Finnair on 5 January 2010 and take over as CEO effective 1 February 2010 .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "3 January 2011 - Finnish flag carrier Finnair Oyj ( HEL : FIA1S ) said today it sealed a nine-year sale and leaseback agreement for its newest Airbus A330 aircraft for syndication into the Japanese operating lease market .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Efficiency programs totalling 100 million euros are under way in Finnair .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finnair expands : Finnair plans to add more flights on routes to Hong Kong , India and Russia .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Founded in 1923 , Finnair is one of the world 's oldest airlines and flies to 60 destinations with a fleet of 63 aircraft , employing 9,500 people .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Jukka Hienonen , the current Finnair CEO , will step down at the end of January 2010 .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Singapore in May 2011 1 July 2010 - Finnish air carrier Finnair Oyj ( HEL : FIA1S ) said today it will open a daily route to Singapore on 30 May 2011 as part of its growth strategy in Asia .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The devices also contains Finnair 's own application for compiling customer feed-back and ideas for product development .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Cost cutting measures , which have produced around EUR70m of savings over the past nine months , have dampened the airline 's loss , Finnair said .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finnish airline Finnair is starting the temporary layoffs of cabin crews in February 2010 .",
+          "label": "neutral"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Finnair a connu une croissance significative en Asie, avec une augmentation de 34,9% des passagers en kilomètres voyageurs en août par rapport à l'année précédente.",
+          "L'entreprise a maintenu ses services en Asie, en accordant un accord avec le syndicat, et a annoncé la mise en place d'un point de vente central pour faciliter les réservations.",
+          "Finnair a atteint un record de passagers transportés en 2005 et 2006, avec une augmentation de 4,5% et 3,5% respectivement, et a annoncé un accord avec le gouvernement britannique pour des vols entre Londres et Helsinki."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Finnair a connu une croissance en Asie en 2011 avec une augmentation de 34,9% des passagers en kilomètres voyageurs.",
+          "L'entreprise a maintenu ses services en Asie et a annoncé un accord avec le gouvernement britannique.",
+          "Finnair a atteint un record de passagers transportés en 2005 et 2006, avec une augmentation de 4,5% et 3,5% respectivement."
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Nordea",
+      "comptes": {
+        "positive": 7,
+        "negative": 0,
+        "neutral": 13
+      },
+      "score": 0.35,
+      "phrases": [
+        {
+          "sentence": "Nordea Group 's operating profit increased in 2010 by 18 percent year-on-year to 3.64 billion euros and total revenue by 3 percent to 9.33 billion euros .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Lemminkainen Oyj said that it has signed credit agreements with Nordea Bank STO : NDA , Pohjola Bank HEL : POH1S , Sampo Bank HEL : SAMAS and Svenska Handelsbanken STO : SHB A .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Finnish silicon wafers manufacturer Okmetic Oyj said on June 29 , 2007 it signed an agreement with Nordea Bank Finland Plc , the local subsidiary of Swedish commercial bank Nordea Bank AB , which will refinance Okmetic 's syndicated bank facility which amounts to some 20 mln euro ( $ 26.9 mln ) .",
+          "label": "positive"
+        },
+        {
+          "sentence": "On January 29 , 2009 The largest Nordic bank Nordea and Finnish retail chain Stockmann launched a regionally unique cooperation project : they are the first to introduce a common MasterCard credit card enabling payments in different states and stores .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "According to Nordic financial group Nordea 's analyst Sami Sarkamies , this makes Nokia 's portfolio competitive again .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "According to Schmardin , Nordea will most likely try to win customers over from other pension fund providers .",
+          "label": "positive"
+        },
+        {
+          "sentence": "According to the CEO of Nordea Bank Estonia Vahur Kraft , Nordea Finland and Stockmann have been cooperating for more than ten years .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Nordea sees a return to positive growth for the Baltic countries in 2011 .",
+          "label": "positive"
+        },
+        {
+          "sentence": "` For Nordea , moving into the new headquarters signifies the beginning of a new era .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Apart from Nordea , also Ergo is competing for the position among the top three pension funds providers in Estonia .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "DnB Nord of Norway is the `` most likely Nordic buyer '' for Citadele , while Nordea would be a `` good strategic fit '' , according to the document published by Pietiek .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Nordea Bank ( STO : NDA ) and Sampo Bank have helped Finnish real estate investment company Sponda ( HEL : SDA1V ) place a EUR100m ( USD125 .4 m ) domestic bond , the company said Friday .",
+          "label": "positive"
+        },
+        {
+          "sentence": "S&P has kept its `` sell '' rating , while Nordea and UBS have reaffirmed their `` buy '' recommendations .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Stockholm-based Nordea Bank ( STO : NDA ) said yesterday it had hired Casper von Koskull to lead its corporate merchant banking and capital markets unit , effective 1 September .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Timo Penttila has been appointed new manager responsible for the asset management of Nordea 's institutional customers in Finland .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Nordea Bank has a large share and vast experience in the Nordic credit card market .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The insurer anticipates its share in Nordea 's net profit to be significant .",
+          "label": "positive"
+        },
+        {
+          "sentence": "` Nordea 's definitely too big for Sampo to acquire , ' said an analyst ` But Sampo would appear to have an agenda for Nordea ahead of the privatisation .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "1 p.m. Central office of Nordea Bank 19 3-ya ulitsa Yamskogo Polya , Building 1 Telephone : 495 777-34-77 ext. 3932 , 3931 03.02.2011 Unimilk - EGM 03-04 .02.2011 XVI international business-summit Food Business Russia 2011 will take place .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "At end-August , Sampo was Nordea 's biggest shareholder with a 20.6 % stake , followed by the state with 19.9 % .",
+          "label": "neutral"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Nordea Group a affiché une croissance de 18% de son bénéfice opérationnel en 2010, passant de 3,64 milliards d'euros à 9,33 milliards d'euros de revenus.",
+          "Le groupe Nordea a noué de nouvelles collaborations avec plusieurs banques, notamment avec Okmetic et Sampo Bank, et a lancé un projet de carte de crédit unique en son genre avec Stockmann.",
+          "Nordea prévoit une croissance positive pour les pays de la Baltique en 2011 et a annoncé la création d'un nouveau siège social à Stockholm."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Nordea a affiché une croissance de son bénéfice opérationnel en 2010",
+          "Le groupe Nordea a noué de nouvelles collaborations avec plusieurs banques",
+          "Nordea prévoit une croissance positive pour les pays de la Baltique en 2011"
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Fiskars",
+      "comptes": {
+        "positive": 12,
+        "negative": 0,
+        "neutral": 8
+      },
+      "score": 0.6,
+      "phrases": [
+        {
+          "sentence": "In January-September 2010 , Fiskars ' net profit went up by 14 % year-on-year to EUR 65.4 million and net sales to EUR 525.3 million from EUR 487.7 million .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` The change will optimize the operational efficiencies of our growing business , '' said Julia Prohaska , director of marketing communications for Fiskars .",
+          "label": "positive"
+        },
+        {
+          "sentence": "In 2009 , Fiskars ' cash flow from operating activities amounted to EUR121m , up from EUR97m in the previous year .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finnish cutlery and hand tools maker Fiskars Oyj Abp ( HEL : FISAS ) said today its net profit rose to EUR 24.1 million ( USD 33.6 m ) in the third quarter of 2010 from EUR 17.9 million a year earlier .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` The transaction strengthens our position ... in design and branded goods , '' said Fiskars president and CEO Heikki Allonen , pointing out that the two groups have relatively few overlapping operations .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Fiskars Brands report net sales of EUR 145.8 mn , up from EUR 138.4 mn .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Fiskars has a strong portfolio of international brands , which include Fiskars , Iittala , Gerber , Silva and Buster .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Fiskars , the World 's  1 Scissors Brand TM , recently won Learning -« Magazine 's 2011 Teachers ' Choice Award for the Classroom .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Founded in 1649 , Fiskars has over 360 years of product quality excellence and is Finland 's oldest company .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "In the Homeware area , Fiskars provides leading branded products for home , kitchen , and interior design .",
+          "label": "positive"
+        },
+        {
+          "sentence": "More than 200 volunteers from Fiskars , the garden tool company , Home Depot ( NYSE : HD ) , the city of Baltimore and the neighborhood are working right now to create a garden sanctuary - in a single day .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The first installment of the Cinema Series concludes with a profile of Finnish inventor Olavi Linden , whose personal artistic journey and work at Fiskars has led to dozens of design awards .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The report profiles 614 companies including many key and niche players worldwide such as Black & Decker Corporation , Fiskars Corporation , Fiskars Brands , Inc. , Husqvarna Outdoor Products Inc. , K+S Group , Ryobi Technologies , Inc. , The Scotts Miracle-Gro Company , and Van Group , Inc. .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "A downloadable instruction sheet , instructional video , and project ideas for the award-winning Everywhere Punch TM Window System can be found at www.fiskars.com .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Wayne Greensmith , Fiskars Brands UK senior brand manager , said : `` We have launched this as we want to give something back to the community .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Today the orange scissors are the iconic symbol of the excellent ergonomic design and superior quality associated with every product from Fiskars .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Fiskars , a 360-year-old global business best known for its orange-handled scissors , expects to derive synergies of EUR5 million a year by consolidating certain parts of the housewares division where the two compete .",
+          "label": "positive"
+        },
+        {
+          "sentence": "MADISON , Wis. , Feb. 6 - PRNewswire - -- Fiskars announces that the United States Patent and Trademark Office has granted a trademark registration for the color orange on its iconic scissor handles .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Consumer products manufacturer Fiskars Corp. will open a distribution and warehouse center in Southaven , creating 100 jobs .",
+          "label": "positive"
+        },
+        {
+          "sentence": "ABN Amro Capital has agreed to sell its Helsinki-based designer homeware producer , Iittala Oyj , to crosstown consumer products group Fiskars Corp. , for EUR230 million to EUR235 million ( $ 310 million to $ 316 million ) .",
+          "label": "neutral"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Fiskars a affiché une croissance de son bénéfice net de 14 % en 2010, passant de 65,4 millions d'euros à 74,5 millions d'euros.",
+          "La société a également augmenté ses ventes de 7,5 %, passant de 487,7 millions d'euros à 525,3 millions d'euros.",
+          "Fiskars a également annoncé une augmentation de son flux de trésorerie de 26 %, passant de 121 millions d'euros à 153 millions d'euros."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Fiskars a affiché une croissance de ses bénéfices et de ses ventes en 2010.",
+          "La société a renforcé son flux de trésorerie, ce qui indique une meilleure santé financière.",
+          "Fiskars a reçu un nouveau brevet pour la couleur orange sur ses poignées de ciseaux, renforçant sa position de marque."
+        ]
+      },
+      "nombres_absents": [
+        "74,5",
+        "7,5",
+        "26",
+        "153"
+      ],
+      "verifie": false
+    },
+    {
+      "entreprise": "Stora Enso",
+      "comptes": {
+        "positive": 11,
+        "negative": 0,
+        "neutral": 9
+      },
+      "score": 0.55,
+      "phrases": [
+        {
+          "sentence": "STORA ENSO , NORSKE SKOG , M-REAL , UPM-KYMMENE Credit Suisse First Boston ( CFSB ) raised the fair value for shares in four of the largest Nordic forestry groups .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Stora Enso 's third-quarter pre-tax profit doubled to EUR 197mn .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Xerox and Stora Enso have teamed up to tailor the iGen3 to the short-run , on-demand packaging market .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Stora Enso R shares rose 1.20 pct to 11.84 eur , UPM-Kymmene was also dragged higher , rising 1.68 pct to 17.56 eur and M-Real B added 2.38 pct to 4.30 eur .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Stora Enso owns 43 percent of Bergvik and earns therefore SEK 1.5 bn on the value appreciation .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Forestries were also higher , driven by yesterday 's bullish analyst comment on Stora Enso in Dagens Industri , dealers said .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Stora Enso will record a capital gain of EUR 33 million as a non-recurring financial item in its fourth quarter 2006 results .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The companies have agreed on long-term cooperation to mechanise harvesting in Stora Enso 's eucalyptus plantations in Southern China .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The broker started UPM-Kymmene , Stora Enso and Sappi with ` equal-weight ' recommendations and Holmen and Norske Skog with ` underweight ' ratings .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Stora Enso Oyj said Friday it will sell its North American unit to NewPage , in a deal valued at euro1 .82 billion US$ 2.52 million .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Vaahto Pulp & Paper , of Finnish Vaahto Group , has been awarded an order to renovate Finnish-Swedish forest industry company Stora Enso 's paperboard machine at the Ingerois Board Mill in Finland .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The machine will have an annual production capacity of 200,000 tonnes of super-calendered magazine paper and other paper grades based on recovered fiber , Stora Enso said .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Paper maker Stora Enso Oyj said Friday it has been acquitted of charges that it participated in a paper price-fixing conspiracy in the United States .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Previously , Vaahto Pulp has supplied headboxes with rectifier roll and dilution control technology for Stora Enso 's mill in Imatra , eastern Finland .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Under the agreement Ponsse will provide forest machine maintenance services to Stora Enso 's Russian wood procurement operations .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Stora Enso , a global paper , packaging and wood products company , and Neste Oil , a Finnish company engaged in the refining and marketing of oil , have inaugurated the demonstration plant at Varkaus , Finland for biomass to liquids production utilizing forestry residues .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The recruitment is related to the relocation of Stora Enso 's research operations to Karlstad , central Sweden .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "A merger between UPM and Finnish-Swedish Stora Enso is not likely either .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Following the move , Stora Enso holding in NewPage will remain unchanged .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Kaupthing forecasts that Finnish-Swedish Stora Enso will close its mill in Reisholz , in Germany .",
+          "label": "neutral"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Stora Enso a vu son bénéfice net tripler à 197 millions d'euros.",
+          "Le marché a reçu de bonnes nouvelles avec une hausse des parts de Stora Enso.",
+          "Le groupe a annoncé un gain de capital non-récurrent de 33 millions d'euros."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Stora Enso a un bénéfice net de 197 millions d'euros",
+          "Le groupe a annoncé un gain de capital non-récurrent",
+          "Le marché a reçu de bonnes nouvelles avec une hausse des parts de Stora Enso"
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Outokumpu",
+      "comptes": {
+        "positive": 12,
+        "negative": 1,
+        "neutral": 7
+      },
+      "score": 0.55,
+      "phrases": [
+        {
+          "sentence": "HELSINKI AFX - Outokumpu Technology said it has signed a 3.5 mln eur agreement with Mongolia 's Erdenet Mining Corporation for the engineering of the first HydroCopper plant to be built at the Erdenet mine site .",
+          "label": "positive"
+        },
+        {
+          "sentence": "ADPnews - Jun 30 , 2009 - Finnish stainless steel maker Outokumpu Oyj HEL : OUT1V said yesterday it signed a three-year EUR 900 million USD 1.3 bn revolving credit facility .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The offer of some 30 million shares aimed to raise more than  x20ac 500 million US$ 640 million , was expected to be completed by Oct. 9 , Outokumpu said .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Finnish Outokumpu Technology has been awarded several new grinding technology contracts .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The Australian company Mirabela Nickel has awarded Outokumpu Technology a contract for grinding technology for its nickel sulfide project in Bahia State , Brazil .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Outokumpu 's chief executive Juha Rantanen expressed his confidence in China market .",
+          "label": "positive"
+        },
+        {
+          "sentence": "The third order awarded to Outokumpu Technology is by Shalkiya Zinc of Kazakhstan for the Shalkiya zinc-lead project in Kazakhstan .",
+          "label": "positive"
+        },
+        {
+          "sentence": "HELSINKI ( AFX ) - Outokumpu said it has agreed to sell the Hitura nickel mine in Finland to Canadian group Belvedere Resources Ltd for 10 mln eur worth of Belvedere shares .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "HELSINKI AFX - Outokumpu said its technology unit has won a 28 mln eur contract from Bosnia-Herzegovina 's Aluminij dd Mostar to upgrade an anode plant .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finland 's leading metals group Outokumpu said its fourth-quarter net profit more than tripled on the back of strong global demand for stainless steel , soaring base metal prices and proceeds from the sale of its technology unit .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Last month , Outokumpu sold more than 80 percent of its technology unit , Outokumpu Technology Oyj , to further its strategic goal of becoming the world 's largest stainless steel maker .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Outokumpu of Finland , stainless steel manufacturer , plans to enter into a supply agreement with the Indian Railways .",
+          "label": "positive"
+        },
+        {
+          "sentence": "At 10.58 am , Outokumpu declined 2.74 pct to 24.87 eur , while the OMX Helsinki 25 was 0.55 pct higher at 2,825.14 and the OMX Helsinki added 0.64 pct to 9,386.89 .",
+          "label": "negative"
+        },
+        {
+          "sentence": "The Finnish business delegation includes representatives from over 20 companies that include Nokia Corp , Finnfund , Outokumpu Oyj , OKO Bank , Alteams Oy and Cargotec Corp. .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Finnish stainless steel manufacturer Outokumpu in Degefors is planning to recruit new engineers in order to meet a retirement wave over the next few years .",
+          "label": "positive"
+        },
+        {
+          "sentence": "After the sale , Outokumpu 's share of the technology unit will be reduced to some 12-20 percent .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "'s Outokumpu Technology business will begin trading on the Nordic Exchange in Helsinki starting Oct. 10 , becoming the sixth company to list on that exchange this year , the company said Friday .",
+          "label": "positive"
+        },
+        {
+          "sentence": "With the government exempting certain stainless steel products from anti-dumping duties , Finland-based Outokumpu today said it will look to enter into supply pacts with the Indian Railways soon .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Outokumpu 's steel mill in Tornio , in Finland , is the suspected source .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The prosecutor is also demanding Outokumpu pay a fine of EUR 800,000 at most .",
+          "label": "neutral"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Outokumpu Technology a signé un accord de 3,5 millions d'euros avec la compagnie minière mongole Erdenet Mining Corporation pour l'ingénierie du premier usine HydroCopper à la mine d'Erdenet.",
+          "Outokumpu a obtenu une facilité de crédit de 900 millions d'euros pour une durée de trois ans, ce qui a permis à la société de lever plus de 640 millions d'euros.",
+          "Outokumpu Technology a remporté plusieurs contrats de technologie de broyage, notamment un contrat pour un projet de nickel sulfureux en Basse-Brésil et un contrat pour un projet de zinc-lead en Kazakhstan."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Outokumpu Technology a signé un accord avec Erdenet Mining Corporation pour un projet de production de cuivre.",
+          "La société a obtenu une facilité de crédit importante pour financer ses activités.",
+          "Outokumpu Technology a gagné de nouveaux contrats de technologie de broyage dans plusieurs pays."
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Talvivaara",
+      "comptes": {
+        "positive": 8,
+        "negative": 1,
+        "neutral": 6
+      },
+      "score": 0.467,
+      "phrases": [
+        {
+          "sentence": "Nyrstar has also agreed to supply to Talvivaara up to 150,000 tonnes of sulphuric acid per annum for use in Talvivaara 's leaching process during the period of supply of the zinc in concentrate .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finnish Larox has signed a contract with the Talvivaara Project for the delivery of filters to the Talvivaara nickel mine in Sotkamo , in Finland .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Finnish Talvivaara Mining Co HEL : TLV1V said Thursday it had picked BofA Merrill Lynch and JPMorgan NYSE : JPM as joint bookrunners of its planned issue of convertible notes worth up to EUR250m USD332m .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The contracts have been signed to acquire uranium produced at the Sotkamo nickel-zinc mine in eastern Finland owned by Talvivaara .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Under the terms of the off-take agreement with Talvivaara , Cameco will provide an up-front investment , to a maximum of $ 60 million , to cover the construction cost of the uranium extraction circuit .",
+          "label": "positive"
+        },
+        {
+          "sentence": "For the first nine months of 2010 , Talvivaara 's net loss narrowed to EUR 8.3 million from EUR 21.9 million for the same period of 2009 .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Talvivaara also maintains its assumption of turning cash flow positive before the year end .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Talvivaara has secured a 10-year off-take agreement for 100 per cent of its main output of nickel and cobalt to Norilsk Nickel and entered into a long-term zinc streaming agreement with Nyrstar NV .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Talvivaara is listed on the London Stock Exchange Main Market and NASDAQ OMX Helsinki and is included in the FTSE 250 Index .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "A total of 131000 Talvivaara Mining Company Plc 's new shares were subscribed for during the period between May 1 , 2010 and June 30 , 2010 under the company 's stock option rights 2007A .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Talvivaara Mining Company PLC ( Talvivaara Mining ) ( LSE : TALV ) , a Finland-based nickel mining business , has installed its second production line at its metals recovery plant on June 9 , 2010 .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Talvivaara Mining Company Plc Talvivaara Mining Company is an internationally significant base metals producer with its primary focus on nickel and zinc using a technology known as bioheapleaching to extract metals out of ore .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "18 March 2010 A leakage in the gypsum pond was detected today at the Talvivaara mine .",
+          "label": "negative"
+        },
+        {
+          "sentence": "ENP Newswire - 22 March 2011 Release date - 21032011 - A total of 13,000 Talvivaara Mining Company Plc 's new shares were subscribed for during the period between 1 January 2011 and 28 February 2011 under the company 's stock option rights 2007A .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The company has a continuous need for alloys such as nickel , ferro-chrome , molybdenum and manganese in its production , said Talvivaara .",
+          "label": "positive"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Talvivaara a renforcé ses contrats avec Nyrstar et Larox, et a annoncé un projet de financement convertible.",
+          "Talvivaara maintient son objectif de devenir positif en termes de flux de trésorerie avant la fin de l'année.",
+          "Le groupe exploite des mines de nickel et de zinc à l'aide d'une technologie innovante appelée bioheapleaching."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Talvivaara a renforcé ses contrats avec Nyrstar et Larox.",
+          "Le groupe maintient son objectif de devenir positif en termes de flux de trésorerie avant la fin de l'année.",
+          "Talvivaara utilise une technologie innovante pour extraire des métaux de l'orbe."
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Kone",
+      "comptes": {
+        "positive": 11,
+        "negative": 2,
+        "neutral": 7
+      },
+      "score": 0.45,
+      "phrases": [
+        {
+          "sentence": "In addition , Kone signed a two-year maintenance contract for the escalators .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Kone 's net sales rose by some 14 % year-on-year in the first nine months of 2008 .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` The acquisition of Elektros Pavara completes KONE 's market expansion strategy in the Baltic Countries .",
+          "label": "positive"
+        },
+        {
+          "sentence": "In 2006 , Kone received an order from Aker Yards to supply 43 customised elevators for the very first Genesis cruise ship which is scheduled to be completed in 2009 .",
+          "label": "positive"
+        },
+        {
+          "sentence": "` This is a repeat order to follow successfully installed 159 elevators in the same Delhi metro system , ' Kone spokeswoman told Thomson Financial News .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Kone 's factory located at Ayanambakkam , a suburb to the west of Chennai , is a fully integrated facility which gives it the capability to address costs .",
+          "label": "positive"
+        },
+        {
+          "sentence": "KONE , headquartered in Espoo , Finland , is one of the world 's leading elevator and escalator companies .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Renzo Piano 's building design will be a wonderful addition to London 's skyline , '' says Noud Veeger , EVP and Area Director for Central and North Europe at KONE .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Finnish lifting equipment maker Kone Oyj said on October 4 , 2007 it won an order worth 15 mln euro $ 21.2 mln to deliver a total of 53 custom designed elevators to Norwegian shipbuilder Aker Yards ASA .",
+          "label": "positive"
+        },
+        {
+          "sentence": "HELSINKI ( Thomson Financial ) - Kone said it has won four orders in Saudi Arabia , United Arab Emirates and Qatar worth 40 mln eur .",
+          "label": "positive"
+        },
+        {
+          "sentence": "`` We are proud to contribute to the creation of a world-class airport facility with KONE 's innovative People Flow TM solutions .",
+          "label": "positive"
+        },
+        {
+          "sentence": "In China , Finnish Kone that provides elevators , escalators , and solutions for modernisation and maintenance will build 342 escalators that will be installed in a high-speed railway section between Beijing and Shanghai in a 1.5 years ' time .",
+          "label": "positive"
+        },
+        {
+          "sentence": "In 2009 , KONE had annual net sales of EUR 4.7 billion and approximately 34,000 employees .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Finnish elevators and escalators maker KONE Corporation said on Tuesday ( 18 March ) that it has received a major order from Sir Robert McAlpine to supply all elevators and escalators for the Watermark Place project in the City of London .",
+          "label": "positive"
+        },
+        {
+          "sentence": "KONE is listed on the Nordic Exchange in Helsinki .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "He joins Technopolis from KONE where he has held various positions within the Group , most recently as Director of Service Business and Business Development for KONE s Middle Eastern operations .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The orders are for 26 machine-room-less KONE MonoSpace elevators , which would be installed during 2006 .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Kone said in court papers that the union action delayed repairs to elevators at the federal courthouse on Jan. 21 and the Saltonstall state office building on Jan. 23 .",
+          "label": "negative"
+        },
+        {
+          "sentence": "Kone shares dropped 4.1 percent to  x20ac 43 US$ 55.77 in Helsinki .",
+          "label": "negative"
+        },
+        {
+          "sentence": "The EU Commission said earlier it had fined ThyssenKrupp , United Technologies Corp 's Otis , Schindler AG and Kone Oyj a total of 992.3 mln eur for alleged cartel activity in the lift market going back twelve years .",
+          "label": "neutral"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Kone a signé un contrat de maintenance de deux ans pour les ascenseurs.",
+          "Les ventes nettes de Kone ont augmenté de 14 % sur une année à partir du premier trimestre 2008.",
+          "Kone a reçu une commande de 53 ascenseurs pour la première croisière Genesis, prévue pour 2009."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Kone a augmenté ses ventes de 14 % en 2008.",
+          "Kone a reçu une commande importante de 53 ascenseurs pour une croisière.",
+          "Kone a obtenu des commandes de 40 millions d'euros en Arabie Saoudite, Emirats Arabes Unis et Qatar."
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Marimekko",
+      "comptes": {
+        "positive": 6,
+        "negative": 1,
+        "neutral": 13
+      },
+      "score": 0.25,
+      "phrases": [
+        {
+          "sentence": "EUR928 ,000 in Q1 2010 6 May 2010 - Finnish textile and clothing design company Marimekko Oyj ( HEL : MMO1V ) said today its net profit rose to EUR928 ,000 in the first quarter of 2010 from EUR13 ,000 in the corresponding period a year earlier .",
+          "label": "positive"
+        },
+        {
+          "sentence": "1 February 2011 - Finnish textile and clothing company Marimekko Oyj HEL : MMO1V said today its preliminary operating profit grew to EUR8 .2 m in 2010 from EUR6 .3 m in 2009 .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Marimekko Group 's full-year net sales are estimated to increase by about 10 % .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Marimekko has today ( 20 November ) signed a license agreement with the Swedish chain , whereby Marimekko will license some of its popular patterns from the 1950s , 1960s and 1970s to H&M .",
+          "label": "positive"
+        },
+        {
+          "sentence": "1 November 2010 - Finnish textile and clothing company Marimekko Oyj ( HEL : MMO1V ) announced on Friday the opening of its first concept store in Seoul in cooperation with Japanese sector player Look Inc ( TYO : 8029 ) .",
+          "label": "positive"
+        },
+        {
+          "sentence": "In the video above Marimekko 's design manager , Noora Niiininoski , explains that the brands are a natural fit for each other because they both have a timeless style .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "`` Our design team has long admired Marimekko 's vivid patterns and colors .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Chic and cheerful , Finnish design house Marimekko has been sending its geometric textiles out into the world for the past 60 years .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Marimekko makes all sorts of colorful little impulse buys `` umbrellas , baby bibs , change purses `` and they 're all for sale , the better to take advantage of shoppers who ca n't commit to furniture but want a piece of the action .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "In 2007 , Marimekko has also opened concept stores in Yokohama and Nagoya , central Japan , in Silver Spring in metropolitan Washington DC , USA , in Graz , central Austria , and in Aalborg , northern Denmark .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "In 2010 , the Marimekko Group s net sales were EUR 73,297 thousand ( EUR 72,473 thousand ) and operating profit was EUR 8,169 thousand ( EUR 6,291 thousand ) .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The Finnish textiles and clothing company Marimekko Corporation ( OMX Helsinki : MMO1V ) reported on Wednesday ( 5 November ) an operating profit of EUR8 .1 m on net sales of EUR59m for the period from January to September 2008 .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The e-commerce site and flagship will be managed by Marimekko North America Retail LLC , a subsidiary established in the U.S. last year .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "`` Printed fabrics and related design expertise have always been the core of Marimekko 's business and brand .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Niina Nenonen , Marimekko 's current director for clothing , bags and accessories lines , will take up this role .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "We are now taking Marimekko there on a distinctly more significant scale .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "`` Marimekko aims to expand its distribution network primarily by increasing the number of concept stores and shop-in-shops .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "`` Marimekko operates in an industry in which changes in the business climate are reflected in consumer demand .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Marimekko is considering further measures in the matter .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Finnish textiles and clothing group Marimekko Oyj posted a net profit of 7.99 mln euro $ 10.4 mln for 2006 , compared to 8.4 mln euro $ 10.9 mln for 2005 .",
+          "label": "negative"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Marimekko affirme une croissance de son bénéfice net avec une augmentation de 7.99 millions d'euros en 2006 par rapport à 2005.",
+          "Le groupe Marimekko prévoit une croissance de 10% des ventes au cours de l'année en cours.",
+          "Le groupe Marimekko ouvre une nouvelle boutique concept à Séoul en partenariat avec Look Inc."
+        ],
+        "tone": "positif",
+        "key_points": [
+          "Marimekko affiche une croissance de son bénéfice net",
+          "Le groupe prévoit une croissance de 10% des ventes",
+          "Marimekko ouvre une nouvelle boutique concept à Séoul"
+        ]
+      },
+      "nombres_absents": [],
+      "verifie": true
+    },
+    {
+      "entreprise": "Elcoteq",
+      "comptes": {
+        "positive": 6,
+        "negative": 2,
+        "neutral": 12
+      },
+      "score": 0.2,
+      "phrases": [
+        {
+          "sentence": "The international electronic industry company Elcoteq has laid off tens of employees from its Tallinn facility ; contrary to earlier layoffs the company contracted the ranks of its office workers , the daily Postimees reported .",
+          "label": "negative"
+        },
+        {
+          "sentence": "Finland-based Elcoteq SE , a privately held provider of electronics manufacturing services to communications companies , said Thursday it signed a long-term manufacturing supply deal with communications equipment company Andrew Corp. .",
+          "label": "positive"
+        },
+        {
+          "sentence": "UK 's Sarantel to outsource part of its processes to Elcoteq plant in Estonia LONDON , Oct 13 , BNS - The British miniature antennas maker Sarantel has signed an agreement to outsource its assembly test and supply chain processes to the plant of Elcoteq in the Estonian capital Tallinn .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "The Elcoteq group recently announced that the last three months of the previous year brought to it a major loss of more than half a billion kroons ( EUR 32 mln ) for the fifth quarter running .",
+          "label": "negative"
+        },
+        {
+          "sentence": "Finnish electronics manufacturing services company Elcoteq signing a cooperation agreement with a Japanese mobile phone manufacturer , bypasses Elcoteq Tallinn , says Jan Kotka , CEO of Elcoteq Tallinn .",
+          "label": "positive"
+        },
+        {
+          "sentence": "About Elcoteq Elcoteq SE is a leading electronics manufacturing services ( EMS ) company in the communications technology field .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Elcoteq 's Electronics Manufacturing Services ( EMS ) Business Segment serves customers globally in Engineering , Manufacturing and Fulfillment services .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "18 May 2010 - Finnish electronics producer Elcoteq SE HEL : ELQAV said today that it has signed an extensive cooperation agreement on industrialisation , manufacturing , distribution and after-market services for mobile phones with Japan 's Sharp TYO : 6753 .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Elcoteq 's stock of orders has stabilised in the past weeks , Mr Krippl said .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Instead , Elcoteq has signed a non-binding Letter of Intent with another Asian strategic investor .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Elcoteq 's revenues in 2007 were approximately EUR 120 million .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Finnish-owned contract manufacturer of electronics Elcoteq Hungary Kft has announced plans to recruit more than 650 new staffers to fulfill new orders in P+®cs , where the company has two plants .",
+          "label": "positive"
+        },
+        {
+          "sentence": "Production will expand to other of Elcoteq 's locations including Mexico and Hungary during 2010 .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Elcoteq has a global network of After Market Service sites which have a long experience in serving Consumer Electronics and Systems Solutions customers .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Elcoteq SE is listed on the Nasdaq OMX Helsinki Ltd. .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Seller is the Finnish Elcoteq Group , the largest European electronics manufacturing services company .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Elcoteq Dongguan was established in 1999 in the Nancheng District of Dongguan , China and is one of Elcoteq s four volume manufacturing plants in the Asia-Pacific region .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Elcoteq SE Stock Exchange Announcement February 4 , 2009 at 10.00 am ( EET ) Elcoteq will publish its financial statements bulletin 2008 on Wednesday , February 11 , at 9.00 am ( EET ) .",
+          "label": "neutral"
+        },
+        {
+          "sentence": "---------------------------------------------------------------------- -------------- Munich , 14 January 2008 : BAVARIA Industriekapital AG closed the acquisition of Elcoteq Communications Technology GmbH in Offenburg , Germany , with the approval of the",
+          "label": "neutral"
+        },
+        {
+          "sentence": "Elcoteq expects its net sales for the last quarter of 2010 to be on the level of the third quarter .",
+          "label": "neutral"
+        }
+      ],
+      "rapport": {
+        "summary": [
+          "Elcoteq a annoncé un accord de coopération avec une entreprise japonaise de téléphones mobiles, ce qui souligne son expansion internationale.",
+          "La société a également annoncé une stabilisation de ses commandes et une poursuite de son expansion en Asie.",
+          "Elcoteq a perdu des bénéfices importants en raison d'une perte de plus de 500 millions de couronnes en quatrième trimestre consécutif."
+        ],
+        "tone": "mitigé",
+        "key_points": [
+          "Elcoteq a signé un accord avec une entreprise japonaise de téléphones mobiles.",
+          "La société a annoncé une stabilisation de ses commandes.",
+          "Elcoteq a perdu des bénéfices importants en raison d'une perte de plus de 500 millions de couronnes."
+        ]
+      },
+      "nombres_absents": [
+        "500",
+        "500"
+      ],
+      "verifie": false
+    }
+  ]
+}

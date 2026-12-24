@@ -1,0 +1,101 @@
+[
+  {
+    "version": "CLASSIF_V1",
+    "mode": "zero-shot",
+    "exemples_dans": null,
+    "f1_macro_val": 0.685,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 76.66666666666667,
+    "latence_moyenne_s": 3.35
+  },
+  {
+    "version": "CLASSIF_V1",
+    "mode": "few-shot",
+    "exemples_dans": "systeme",
+    "f1_macro_val": 0.764,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 88.33333333333333,
+    "latence_moyenne_s": 4.18
+  },
+  {
+    "version": "CLASSIF_V1",
+    "mode": "few-shot",
+    "exemples_dans": "demande",
+    "f1_macro_val": 0.787,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 86.66666666666667,
+    "latence_moyenne_s": 4.54
+  },
+  {
+    "version": "CLASSIF_V2",
+    "mode": "zero-shot",
+    "exemples_dans": null,
+    "f1_macro_val": 0.8,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 71.66666666666667,
+    "latence_moyenne_s": 2.52
+  },
+  {
+    "version": "CLASSIF_V2",
+    "mode": "few-shot",
+    "exemples_dans": "systeme",
+    "f1_macro_val": 0.687,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 60.0,
+    "latence_moyenne_s": 3.31
+  },
+  {
+    "version": "CLASSIF_V2",
+    "mode": "few-shot",
+    "exemples_dans": "demande",
+    "f1_macro_val": 0.793,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 75.0,
+    "latence_moyenne_s": 3.12
+  },
+  {
+    "version": "CLASSIF_V3",
+    "mode": "zero-shot",
+    "exemples_dans": null,
+    "f1_macro_val": 0.88,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 98.33333333333333,
+    "latence_moyenne_s": 2.78
+  },
+  {
+    "version": "CLASSIF_V3",
+    "mode": "few-shot",
+    "exemples_dans": "systeme",
+    "f1_macro_val": 0.593,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 96.66666666666667,
+    "latence_moyenne_s": 3.37
+  },
+  {
+    "version": "CLASSIF_V3",
+    "mode": "few-shot",
+    "exemples_dans": "demande",
+    "f1_macro_val": 0.79,
+    "n": 60,
+    "json_valide_1er_essai_pct": 100.0,
+    "repli_neutre": 0,
+    "trigger_words_presents_pct": 95.0,
+    "latence_moyenne_s": 3.09
+  }
+]

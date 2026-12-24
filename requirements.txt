@@ -1,0 +1,20 @@
+# Données et modèles classiques
+pandas
+numpy
+scikit-learn
+matplotlib
+vaderSentiment
+textblob
+pysentiment2
+# Transformers (installer torch avec CUDA à part si vous avez un GPU NVIDIA, voir README)
+torch
+transformers
+sentence-transformers
+# LLM local (Ollama) et validation
+requests
+pydantic
+tqdm
+# RAG : base vectorielle
+chromadb
+# Démo
+streamlit

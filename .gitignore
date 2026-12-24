@@ -1,0 +1,15 @@
+# Environnement Python
+.venv/
+__pycache__/
+
+# Modèle de 317 Mo, trop gros pour GitHub (max 100 Mo par fichier)
+# À recréer avec : python -m finsent.evaluate --only distilroberta
+models/
+
+# Vidéos : partagées par un lien externe
+video/
+
+# Fichiers temporaires de la base ChromaDB
+data/chroma/*-journal
+data/chroma/*-wal
+data/chroma/*-shm

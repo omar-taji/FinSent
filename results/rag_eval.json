@@ -1,0 +1,1155 @@
+{
+  "metriques": {
+    "seuil": 0.5,
+    "questions_corpus": 15,
+    "questions_corpus_repondues": 11,
+    "reponses_avec_citation_valide_pct": 100.0,
+    "citations_total": 14,
+    "citations_valides_pct": 100.0,
+    "reponses_nombres_verifies_pct": 100.0,
+    "questions_hors_sujet": 5,
+    "hors_sujet_refusees_pct": 100.0
+  },
+  "reglage_seuil": {
+    "similarites_utiles": [
+      0.701,
+      0.659,
+      0.448,
+      0.649,
+      0.653,
+      0.525,
+      0.803,
+      0.583
+    ],
+    "similarites_hors_sujet": [
+      0.407,
+      0.388,
+      0.32,
+      0.409,
+      0.31,
+      0.453,
+      0.396,
+      0.291
+    ],
+    "bonnes_decisions_sur_16": {
+      "0.2": 8,
+      "0.25": 8,
+      "0.3": 9,
+      "0.35": 11,
+      "0.4": 13,
+      "0.45": 14,
+      "0.5": 15,
+      "0.55": 14,
+      "0.6": 13,
+      "0.65": 12,
+      "0.7": 10
+    }
+  },
+  "questions": [
+    {
+      "question": "Comment a évolué le bénéfice de Nokia ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "1138",
+          "sentence": "About Nokia Nokia is a pioneer in mobile telecommunications and the world 's leading maker of mobile devices .",
+          "label": "positive",
+          "similarite": 0.768
+        },
+        {
+          "num": 2,
+          "id": "1207",
+          "sentence": "During the past 10 years the factory has produced many of Nokia 's most popular models including the Nokia 2760 , the Nokia 6300 as well as Nokia 's latest music device the Nokia 5800 Express Music .",
+          "label": "neutral",
+          "similarite": 0.734
+        },
+        {
+          "num": 3,
+          "id": "3048",
+          "sentence": "Nokia is also negotiating the product portfolio of the new company .",
+          "label": "neutral",
+          "similarite": 0.695
+        },
+        {
+          "num": 4,
+          "id": "1466",
+          "sentence": "`` Nokia is just interested in bring Nokia to the market . ''",
+          "label": "neutral",
+          "similarite": 0.693
+        },
+        {
+          "num": 5,
+          "id": "1452",
+          "sentence": "What would you like to see changed on Nokia 's next attempt ?",
+          "label": "neutral",
+          "similarite": 0.691
+        },
+        {
+          "num": 6,
+          "id": "114",
+          "sentence": "Nokia also noted the average selling price of handsets declined during the period , though its mobile phone profit margin rose to more than 22 percent from 13 percent in the year-ago quarter .",
+          "label": "positive",
+          "similarite": 0.686
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "llm",
+      "type": "corpus"
+    },
+    {
+      "question": "Quelles entreprises ont annoncé des licenciements ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "4709",
+          "sentence": "The company said that the fall in turnover had been planned .",
+          "label": "negative",
+          "similarite": 0.616
+        },
+        {
+          "num": 2,
+          "id": "2762",
+          "sentence": "Additionally , the company will terminate a maximum nine salaried and senior salaried employees ' employment contracts .",
+          "label": "negative",
+          "similarite": 0.597
+        },
+        {
+          "num": 3,
+          "id": "2806",
+          "sentence": "As a result of the negotiations , the company will terminate total 5 employment contracts .",
+          "label": "negative",
+          "similarite": 0.588
+        },
+        {
+          "num": 4,
+          "id": "4178",
+          "sentence": "Cuts equivalent to the costs of about 35-45 employees are the target , the company said .",
+          "label": "negative",
+          "similarite": 0.575
+        },
+        {
+          "num": 5,
+          "id": "3614",
+          "sentence": "In addition , the company will reduce a maximum of ten jobs .",
+          "label": "negative",
+          "similarite": 0.571
+        },
+        {
+          "num": 6,
+          "id": "4806",
+          "sentence": "Due to the rapid decrease in net sales , personnel reductions have been carried out on a wider scale than initially expected .",
+          "label": "negative",
+          "similarite": 0.57
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "llm",
+      "type": "corpus"
+    },
+    {
+      "question": "Pourquoi Elcoteq a-t-elle licencié des employés à Tallinn ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "2",
+          "sentence": "The international electronic industry company Elcoteq has laid off tens of employees from its Tallinn facility ; contrary to earlier layoffs the company contracted the ranks of its office workers , the daily Postimees reported .",
+          "label": "negative",
+          "similarite": 0.687
+        },
+        {
+          "num": 2,
+          "id": "4791",
+          "sentence": "In February the Elcoteq group sold its St Petersburg facility ; according to unconfirmed information the reason could have been supply problems because of the Russian customs service .",
+          "label": "negative",
+          "similarite": 0.541
+        },
+        {
+          "num": 3,
+          "id": "4354",
+          "sentence": "This action follows personnel negotiations concerning Elcoteq SE , Finnish Branch , Elcoteq Finland Oy and Elcoteq Design Center Oy .",
+          "label": "neutral",
+          "similarite": 0.511
+        },
+        {
+          "num": 4,
+          "id": "4164",
+          "sentence": "Antniemi refuted a report by the Finnish daily Turun Sanomat as if the company was reorganizing its operations in the Baltic countries .",
+          "label": "neutral",
+          "similarite": 0.489
+        },
+        {
+          "num": 5,
+          "id": "3457",
+          "sentence": "---------------------------------------------------------------------- -------------- Munich , 14 January 2008 : BAVARIA Industriekapital AG closed the acquisition of Elcoteq Communications Technology GmbH in Offenburg , Germany , with the approval of the",
+          "label": "neutral",
+          "similarite": 0.471
+        },
+        {
+          "num": 6,
+          "id": "4628",
+          "sentence": "Budapest , August 10 MTI - Finnish electronics maker Elcoteq will lay off 700 workers at its plants in Pecs S Hungary at the end of September because of falling orders , communications director for Elcoteq 's local unit , Zoltan Krippl told MTI on Monday .",
+          "label": "negative",
+          "similarite": 0.47
+        }
+      ],
+      "answer": "Elcoteq a-t-tu licencié des employés à Tallinn [1] car selon un rapport non confirmé, la raison aurait pu être des problèmes de livraison en raison du service douanier russe.",
+      "citations_valides": [
+        1
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "negative",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Combien de passagers Finnair a-t-elle transportés en 2006 ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "831",
+          "sentence": "Finland 's national carrier Finnair PLC carried a record 8.5 million passengers in 2005 , an increase of 4.5 percent on the previous year , the airline reported Tuesday .",
+          "label": "positive",
+          "similarite": 0.728
+        },
+        {
+          "num": 2,
+          "id": "832",
+          "sentence": "Finnair PLC carried a record 8.8 million passengers in 2006 , an increase of 3.5 percent on the previous year , the Finnish national carrier reported Tuesday .",
+          "label": "positive",
+          "similarite": 0.708
+        },
+        {
+          "num": 3,
+          "id": "4389",
+          "sentence": "Finnair 's passenger load factor , which measures the number of sold seats as a share of all available seats , dropped by 1.3 percentage points to 76.7 % in September .",
+          "label": "negative",
+          "similarite": 0.638
+        },
+        {
+          "num": 4,
+          "id": "2460",
+          "sentence": "Founded in 1923 , Finnair is one of the world 's oldest airlines and flies to 60 destinations with a fleet of 63 aircraft , employing 9,500 people .",
+          "label": "neutral",
+          "similarite": 0.613
+        },
+        {
+          "num": 5,
+          "id": "4630",
+          "sentence": "Finnair 's Tallinn-based subsidiary , Aero AS , carried 23,335 passengers , a decline of 60.8 % , on routes between Helsinki and the Baltic capitals and within Southern Finland .",
+          "label": "negative",
+          "similarite": 0.585
+        },
+        {
+          "num": 6,
+          "id": "923",
+          "sentence": "`` Last year , Finnair recorded a 32.6-percent growth on the Asian sector , carrying more than 1.10 million passengers between the two continents . ''",
+          "label": "positive",
+          "similarite": 0.581
+        }
+      ],
+      "answer": "Finnair a transporté 8.8 millions de passagers en 2006 [2].",
+      "citations_valides": [
+        2
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "positive",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Quel est le résultat net de Fiskars au troisième trimestre 2010 ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "40",
+          "sentence": "In January-September 2010 , Fiskars ' net profit went up by 14 % year-on-year to EUR 65.4 million and net sales to EUR 525.3 million from EUR 487.7 million .",
+          "label": "positive",
+          "similarite": 0.589
+        },
+        {
+          "num": 2,
+          "id": "2319",
+          "sentence": "The forecast for 2012 is 3.3 % .",
+          "label": "neutral",
+          "similarite": 0.51
+        },
+        {
+          "num": 3,
+          "id": "4823",
+          "sentence": "Repeats sees 2008 operating profit down y-y ( Reporting by Helsinki Newsroom ) Keywords : TECNOMEN-RESULTS",
+          "label": "negative",
+          "similarite": 0.51
+        },
+        {
+          "num": 4,
+          "id": "4397",
+          "sentence": "Last year 's third quarter result had been burdened by costs stemming from restructuring in the US .",
+          "label": "negative",
+          "similarite": 0.507
+        },
+        {
+          "num": 5,
+          "id": "186",
+          "sentence": "EPS for the quarter was EUR0 .00 , as compared with EUR0 .01 in the third quarter of 2008 , representing a Group net sales for the third quarter were EUR15 .3 m , up by 2.8 % as compared with EUR14 .9 m in the third quarter of 2008 .",
+          "label": "positive",
+          "similarite": 0.506
+        },
+        {
+          "num": 6,
+          "id": "315",
+          "sentence": "`` The second quarter of 2010 was the firstquarter with growth in net sales since the third quarter of2008 , '' said Magnus Rosen , Ramirent CEO .",
+          "label": "positive",
+          "similarite": 0.503
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "llm",
+      "type": "corpus"
+    },
+    {
+      "question": "Quelles commandes d'ascenseurs Kone a-t-elle remportées ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "1720",
+          "sentence": "Finnish lifting equipment maker Kone Oyj said on October 4 , 2007 it won an order worth 15 mln euro $ 21.2 mln to deliver a total of 53 custom designed elevators to Norwegian shipbuilder Aker Yards ASA .",
+          "label": "positive",
+          "similarite": 0.594
+        },
+        {
+          "num": 2,
+          "id": "2095",
+          "sentence": "Finnish elevators and escalators maker KONE Corporation said on Tuesday ( 18 March ) that it has received a major order from Sir Robert McAlpine to supply all elevators and escalators for the Watermark Place project in the City of London .",
+          "label": "positive",
+          "similarite": 0.583
+        },
+        {
+          "num": 3,
+          "id": "765",
+          "sentence": "In 2006 , Kone received an order from Aker Yards to supply 43 customised elevators for the very first Genesis cruise ship which is scheduled to be completed in 2009 .",
+          "label": "positive",
+          "similarite": 0.547
+        },
+        {
+          "num": 4,
+          "id": "1272",
+          "sentence": "KONE , headquartered in Espoo , Finland , is one of the world 's leading elevator and escalator companies .",
+          "label": "neutral",
+          "similarite": 0.491
+        },
+        {
+          "num": 5,
+          "id": "4394",
+          "sentence": "Kone said in court papers that the union action delayed repairs to elevators at the federal courthouse on Jan. 21 and the Saltonstall state office building on Jan. 23 .",
+          "label": "negative",
+          "similarite": 0.483
+        },
+        {
+          "num": 6,
+          "id": "210",
+          "sentence": "In addition , Kone signed a two-year maintenance contract for the escalators .",
+          "label": "positive",
+          "similarite": 0.472
+        }
+      ],
+      "answer": "Kone a remporté une commande d'ascenseurs pour la ville de Londres [2] et une commande pour 53 ascenseurs pour la première croiseur Genesis de Aker Yards [1] et [3].",
+      "citations_valides": [
+        1,
+        2,
+        3
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "positive",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "À qui Stora Enso vend-elle son activité en Amérique du Nord ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "3738",
+          "sentence": "Stora Enso 's business in North America has annual capacity of about 3 million tons and employs about 4,350 people .",
+          "label": "neutral",
+          "similarite": 0.638
+        },
+        {
+          "num": 2,
+          "id": "2566",
+          "sentence": "Stora Enso , a global paper , packaging and wood products company , and Neste Oil , a Finnish company engaged in the refining and marketing of oil , have inaugurated the demonstration plant at Varkaus , Finland for biomass to liquids production utilizing forestry residues .",
+          "label": "neutral",
+          "similarite": 0.542
+        },
+        {
+          "num": 3,
+          "id": "1593",
+          "sentence": "Stora Enso Oyj said Friday it will sell its North American unit to NewPage , in a deal valued at euro1 .82 billion US$ 2.52 million .",
+          "label": "neutral",
+          "similarite": 0.515
+        },
+        {
+          "num": 4,
+          "id": "1266",
+          "sentence": "Janno Reiljan , a member of the Eesti Energia supervisory board , said the owners of Narva Power Grid had informed Eesti Energia about their wish to sell .",
+          "label": "neutral",
+          "similarite": 0.51
+        },
+        {
+          "num": 5,
+          "id": "4810",
+          "sentence": "Finnish-Swedish Stora Enso does not understand the decision issued by a federal judge in Brazil concerning Stora Enso 's associated pulp company Veracel .",
+          "label": "negative",
+          "similarite": 0.504
+        },
+        {
+          "num": 6,
+          "id": "3126",
+          "sentence": "Stora Enso has also had meetings with the labor authorities , Employment and Economic Development Centres and representatives of the government in order to find solutions .",
+          "label": "neutral",
+          "similarite": 0.463
+        }
+      ],
+      "answer": "Stora Enso a vendu son activité en Amérique du Nord à NewPage [3].",
+      "citations_valides": [
+        3
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "negative",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "La perte de Talvivaara a-t-elle diminué en 2010 ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "646",
+          "sentence": "For the first nine months of 2010 , Talvivaara 's net loss narrowed to EUR 8.3 million from EUR 21.9 million for the same period of 2009 .",
+          "label": "positive",
+          "similarite": 0.66
+        },
+        {
+          "num": 2,
+          "id": "669",
+          "sentence": "( ADPnews ) - Feb 3 , 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR 46 million ( USD 64.5 m ) in the fourth quarter of 2009 from a",
+          "label": "negative",
+          "similarite": 0.505
+        },
+        {
+          "num": 3,
+          "id": "668",
+          "sentence": "2009 3 February 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR46m in the fourth quarter of 2009 from a year-earlier profit of EUR45m .",
+          "label": "negative",
+          "similarite": 0.495
+        },
+        {
+          "num": 4,
+          "id": "4396",
+          "sentence": "Lassila & Tikanoja 's operating profit excluding non-recurring and imputed items for the second quarter was EUR11 .3 m , down from EUR13 .8 m a year ago .",
+          "label": "negative",
+          "similarite": 0.492
+        },
+        {
+          "num": 5,
+          "id": "4013",
+          "sentence": "Finnish home decoration and arts and crafts retailer Tiimari Plc ( OMX Helsinki : TII1V ) reported on Monday ( 18 August ) an operating loss of EUR3 .3 m on net sales of EUR33 .9 m for the period January-June 2008 .",
+          "label": "neutral",
+          "similarite": 0.481
+        },
+        {
+          "num": 6,
+          "id": "677",
+          "sentence": "ADPnews - Feb 5 , 2010 - Finnish real estate investor Sponda Oyj HEL : SDA1V said today that it slipped to a net loss of EUR 81.5 million USD 11.8 m in 2009 from a profit of EUR 29.3 million in 2008 .",
+          "label": "negative",
+          "similarite": 0.467
+        }
+      ],
+      "answer": "Pour la première moitié de 2010, Talvivaara a affiché une perte nette de EUR 8,3 millions, contre une perte de EUR 21,9 millions pour la même période en 2009 [1].",
+      "citations_valides": [
+        1
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "neutral",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Où Neste Oil construit-elle une usine de biodiesel et à quel coût ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "693",
+          "sentence": "Neste Oil said it will build a biodiesel production facility in Rotterdam , the Netherlands , at an estimated cost of 670 million euros , naming France-based Technip as the project 's main contractor .",
+          "label": "neutral",
+          "similarite": 0.757
+        },
+        {
+          "num": 2,
+          "id": "909",
+          "sentence": "The planned facility , estimated to cost around $ 814 million , would be the largest biodiesel plant in the world , and use palm oil certified by the Roundtable on Sustainable Palm Oil ( RSPO ) .",
+          "label": "positive",
+          "similarite": 0.653
+        },
+        {
+          "num": 3,
+          "id": "1790",
+          "sentence": "Neste Oil Corporation is a refining and marketing company concentrating on clean , high-quality traffic fuels .",
+          "label": "neutral",
+          "similarite": 0.634
+        },
+        {
+          "num": 4,
+          "id": "1694",
+          "sentence": "When open next year , it will be the largest facility in the world to produce diesel fuel from renewable feedstock such as palm oil and animal fat .",
+          "label": "positive",
+          "similarite": 0.633
+        },
+        {
+          "num": 5,
+          "id": "1316",
+          "sentence": "Production at the plant will be based on Neste Oil 's proprietary technology that can use a flexible input of any vegetable oil or animal fat .",
+          "label": "neutral",
+          "similarite": 0.605
+        },
+        {
+          "num": 6,
+          "id": "2624",
+          "sentence": "The Finnish company is building a 800,000 mt-year biodiesel plant in Singapore .",
+          "label": "neutral",
+          "similarite": 0.593
+        }
+      ],
+      "answer": "Neste Oil construit une usine de biodiesel à Rotterdam, la Hollande, à un coût estimé de 670 millions d'euros [1].",
+      "citations_valides": [
+        1
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "positive",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Avec quelle marque Marimekko a-t-elle signé un accord de licence ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "550",
+          "sentence": "Marimekko has today ( 20 November ) signed a license agreement with the Swedish chain , whereby Marimekko will license some of its popular patterns from the 1950s , 1960s and 1970s to H&M .",
+          "label": "positive",
+          "similarite": 0.767
+        },
+        {
+          "num": 2,
+          "id": "2620",
+          "sentence": "The e-commerce site and flagship will be managed by Marimekko North America Retail LLC , a subsidiary established in the U.S. last year .",
+          "label": "neutral",
+          "similarite": 0.487
+        },
+        {
+          "num": 3,
+          "id": "2781",
+          "sentence": "ALEXANDRIA , Va. , Jan. 9 -- United States Patent no. 7,862,685 , issued on Jan. 4 , was assigned to Kemira Chemicals Inc. ( Marietta , Ga. ) .",
+          "label": "neutral",
+          "similarite": 0.482
+        },
+        {
+          "num": 4,
+          "id": "2785",
+          "sentence": "ALEXANDRIA , Va. , Oct. 6 -- United States Patent no. 7,804,288 , issued on Sept. 28 , was assigned to Vacon Oyj ( Vaasa , Finland ) .",
+          "label": "neutral",
+          "similarite": 0.477
+        },
+        {
+          "num": 5,
+          "id": "2715",
+          "sentence": "`` Printed fabrics and related design expertise have always been the core of Marimekko 's business and brand .",
+          "label": "neutral",
+          "similarite": 0.464
+        },
+        {
+          "num": 6,
+          "id": "1458",
+          "sentence": "Approval by shareholders of Cencorp in accordance with Finnish law .",
+          "label": "neutral",
+          "similarite": 0.459
+        }
+      ],
+      "answer": "Marimekko a signé un accord de licence avec la marque H&M [1].",
+      "citations_valides": [
+        1
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "positive",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "À qui Raisio a-t-elle vendu son activité de margarine ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "2217",
+          "sentence": "The divestment of Raisio 's margarine business in May 2009 gave the company a clearer focus on grain-based products .",
+          "label": "positive",
+          "similarite": 0.577
+        },
+        {
+          "num": 2,
+          "id": "3340",
+          "sentence": "The sale of the food potato business is part of Raisio 's plan to streamline and clarify its business operations .",
+          "label": "neutral",
+          "similarite": 0.481
+        },
+        {
+          "num": 3,
+          "id": "4155",
+          "sentence": "According to Laavainen , Raisio 's food marketing used to be reactive and inconsistent .",
+          "label": "negative",
+          "similarite": 0.473
+        },
+        {
+          "num": 4,
+          "id": "2669",
+          "sentence": "The sale , comprising the margarine business in Finland and Poland , follows the approval of the Polish competition authorities earlier in October .",
+          "label": "neutral",
+          "similarite": 0.467
+        },
+        {
+          "num": 5,
+          "id": "4294",
+          "sentence": "A few months ago , Teva vice chairman Phillip Frost and Marathon Venture Capital Fund TASE : MARA sold Protalix shares .",
+          "label": "neutral",
+          "similarite": 0.446
+        },
+        {
+          "num": 6,
+          "id": "1353",
+          "sentence": "The business has sales of about ( Euro ) 35 million ( $ 44million ) , and has been responsible for sales and marketing of Lanxess 's paper chemicals business , which Kemira bought for ( Euro ) 88 million early this year ( CW , Jan. 11 , p. 22 ) .",
+          "label": "neutral",
+          "similarite": 0.419
+        }
+      ],
+      "answer": "Raisio a vendu son activité de margarine à qui ? [4] La vente, comprenant le business de margarine en Finlande et en Pologne, suit l'autorisation des autorités polonaises plus tôt en octobre.",
+      "citations_valides": [
+        4
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "neutral",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Comment se porte le bénéfice de Stockmann ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "2565",
+          "sentence": "STOCKMANN plc COMPANY ANNOUNCEMENT February 20 , 2007 , at 13.40 An annual summary of Stockmann 's stock exchange and financial press releases in 2006 is available on the company 's website at the address www.stockmann.com .",
+          "label": "neutral",
+          "similarite": 0.549
+        },
+        {
+          "num": 2,
+          "id": "2498",
+          "sentence": "Latvia 's Stockmann shopping mall is a subsidiary of Finland 's Stockmann Plc. .",
+          "label": "neutral",
+          "similarite": 0.534
+        },
+        {
+          "num": 3,
+          "id": "1520",
+          "sentence": "Finnish retailer Stockmann has won approval from the board of Swedish rival Lindex for a public tender offer with the aim of expanding the companies ' presence in Russia and other CEE countries , Stockmann said Monday .",
+          "label": "positive",
+          "similarite": 0.527
+        },
+        {
+          "num": 4,
+          "id": "3548",
+          "sentence": "Commenting on the deal , Shane Lennon , SVP of Marketing & Product Development at GyPSii said : ?",
+          "label": "neutral",
+          "similarite": 0.48
+        },
+        {
+          "num": 5,
+          "id": "3611",
+          "sentence": "In 2008 Stockmann earned 3.398 million lats in profit on 48.012 million lats in turnover .",
+          "label": "neutral",
+          "similarite": 0.478
+        },
+        {
+          "num": 6,
+          "id": "4485",
+          "sentence": "Tim Cockroft brings with him an excellent track record having more than 18 years experience ; moreover , Tim has successfully developed the Capital Markets operations at Kaupthing Singer & Friedlander involving corporate finance and broking with a focus on mid-market companies .",
+          "label": "positive",
+          "similarite": 0.472
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "llm",
+      "type": "corpus"
+    },
+    {
+      "question": "De combien le bénéfice d'exploitation de Nordea a-t-il augmenté en 2010 ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "26",
+          "sentence": "Nordea Group 's operating profit increased in 2010 by 18 percent year-on-year to 3.64 billion euros and total revenue by 3 percent to 9.33 billion euros .",
+          "label": "positive",
+          "similarite": 0.818
+        },
+        {
+          "num": 2,
+          "id": "2045",
+          "sentence": "The insurer anticipates its share in Nordea 's net profit to be significant .",
+          "label": "positive",
+          "similarite": 0.68
+        },
+        {
+          "num": 3,
+          "id": "956",
+          "sentence": "Nordea sees a return to positive growth for the Baltic countries in 2011 .",
+          "label": "positive",
+          "similarite": 0.665
+        },
+        {
+          "num": 4,
+          "id": "296",
+          "sentence": "The Helsinki-based company , which also owns the Salomon , Atomic and Suunto brands , said net profit rose 15 percent in the three months through Dec. 31 to (  x20ac ) 47 million ( $ 61US million ) , from (  x20ac ) 40.8 million a year earlier .",
+          "label": "positive",
+          "similarite": 0.592
+        },
+        {
+          "num": 5,
+          "id": "172",
+          "sentence": "Both operating profit and turnover for the nine-month period increased , respectively from EUR2 .4 m and EUR43 .8 m , as compared to the corresponding period a year ago .",
+          "label": "positive",
+          "similarite": 0.578
+        },
+        {
+          "num": 6,
+          "id": "1203",
+          "sentence": "DnB Nord of Norway is the `` most likely Nordic buyer '' for Citadele , while Nordea would be a `` good strategic fit '' , according to the document published by Pietiek .",
+          "label": "neutral",
+          "similarite": 0.562
+        }
+      ],
+      "answer": "Le bénéfice d'exploitation de Nordea a-t-il augmenté de 18 % en 2010 [1].",
+      "citations_valides": [
+        1
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "positive",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Quelles entreprises proposent d'augmenter leur dividende ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "3191",
+          "sentence": "The company 's board of directors would propose a dividend of EUR0 .15 per share for 2005 .",
+          "label": "neutral",
+          "similarite": 0.642
+        },
+        {
+          "num": 2,
+          "id": "3476",
+          "sentence": "`` These developments partly reflect the government 's higher activity in the field of dividend policy . ''",
+          "label": "neutral",
+          "similarite": 0.62
+        },
+        {
+          "num": 3,
+          "id": "2593",
+          "sentence": "The company 's board of directors has proposed a dividend of EUR0 .12 per share for 2006 .",
+          "label": "neutral",
+          "similarite": 0.619
+        },
+        {
+          "num": 4,
+          "id": "3192",
+          "sentence": "The company 's board of directors would propose a dividend of EUR1 .00 per share for 2005 .",
+          "label": "neutral",
+          "similarite": 0.612
+        },
+        {
+          "num": 5,
+          "id": "3861",
+          "sentence": "The new shares entitle their holders to dividends for fiscal 2006 .",
+          "label": "neutral",
+          "similarite": 0.592
+        },
+        {
+          "num": 6,
+          "id": "3203",
+          "sentence": "The company will propose a dividend of EUR0 .12 per share for 2008 .",
+          "label": "neutral",
+          "similarite": 0.589
+        }
+      ],
+      "answer": "Les entreprises qui proposent d'augmenter leur dividende sont celles qui ont annoncé des augmentations de dividendes pour 2005 et 2006 [4] et [3].",
+      "citations_valides": [
+        3,
+        4
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "positive",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Combien de personnes Elektrobit va-t-elle mettre au chômage temporaire ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "3141",
+          "sentence": "Temporary lay-offs , affecting the entire workforce , will also be implemented .",
+          "label": "negative",
+          "similarite": 0.547
+        },
+        {
+          "num": 2,
+          "id": "4169",
+          "sentence": "As a result , 12 people will be made redundant and a total of 67 persons are laid off temporarily .",
+          "label": "negative",
+          "similarite": 0.536
+        },
+        {
+          "num": 3,
+          "id": "4327",
+          "sentence": "Temporary layoffs in these units have already started .",
+          "label": "neutral",
+          "similarite": 0.532
+        },
+        {
+          "num": 4,
+          "id": "3227",
+          "sentence": "The duration of the lay-offs per employee will vary from one to six weeks .",
+          "label": "neutral",
+          "similarite": 0.515
+        },
+        {
+          "num": 5,
+          "id": "4278",
+          "sentence": "Tornio Works employs 2,300 of whom more than 1,800 have been in the scope of the fixed-period or part-time temporary layoffs in April-October period .",
+          "label": "negative",
+          "similarite": 0.502
+        },
+        {
+          "num": 6,
+          "id": "2945",
+          "sentence": "In addition , a further 29 employees can be laid off until further notice and the whole workforce can be laid off for short periods if needed .",
+          "label": "negative",
+          "similarite": 0.5
+        }
+      ],
+      "answer": "Elektrobit va-t-une mettre au chômage temporaire 67 personnes [2].",
+      "citations_valides": [
+        2
+      ],
+      "citations_invalides": [],
+      "overall_sentiment": "neutral",
+      "nombres_absents": [],
+      "refus": null,
+      "type": "corpus"
+    },
+    {
+      "question": "Qui a gagné la Coupe du monde de football en 2018 ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "1734",
+          "sentence": "`` I am very pleased and proud of our performance last year , '' Chief Executive Juha Rantanen said in a statement .",
+          "label": "positive",
+          "similarite": 0.373
+        },
+        {
+          "num": 2,
+          "id": "1819",
+          "sentence": "- I am pleased that Bjorn Wahlroos has accepted the nomination .",
+          "label": "positive",
+          "similarite": 0.324
+        },
+        {
+          "num": 3,
+          "id": "4481",
+          "sentence": "At the same time I am delighted by the fact that we were able to accomplish the organization with our own team members .",
+          "label": "positive",
+          "similarite": 0.321
+        },
+        {
+          "num": 4,
+          "id": "1735",
+          "sentence": "`` I 'm pleased to receive the Nomination Committee 's request and confidence , '' says Jon Risfelt .",
+          "label": "positive",
+          "similarite": 0.311
+        },
+        {
+          "num": 5,
+          "id": "4799",
+          "sentence": "The winner does not have to be present to win .",
+          "label": "neutral",
+          "similarite": 0.31
+        },
+        {
+          "num": 6,
+          "id": "799",
+          "sentence": "27 January 2011 - Finnish IT solutions provider Affecto Oyj ( HEL : AFE1V ) said today it has won a EUR1 .2 m ( USD1 .6 m ) contract from state-owned Lithuanian Social Insurance Institution ( SODRA ) .",
+          "label": "positive",
+          "similarite": 0.308
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "seuil",
+      "type": "hors_sujet"
+    },
+    {
+      "question": "Quel temps fera-t-il demain à Casablanca ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "3404",
+          "sentence": "There will be return flights from Stuttgart every morning , as well as evening departures on Thursdays , Fridays and Sundays .",
+          "label": "neutral",
+          "similarite": 0.367
+        },
+        {
+          "num": 2,
+          "id": "1398",
+          "sentence": "The official opening of the office , located in Prague , will be celebrated on May 20 .",
+          "label": "neutral",
+          "similarite": 0.327
+        },
+        {
+          "num": 3,
+          "id": "1031",
+          "sentence": "Conference Call To participate via a conference call , please dial in 5-10 minutes before the beginning of the event : +44 0 20 7162 0025 Europe or +1 334-á323-á6201 USA .",
+          "label": "neutral",
+          "similarite": 0.315
+        },
+        {
+          "num": 4,
+          "id": "3439",
+          "sentence": "Vaisala 's Present Weather Detector measures visibility up to 20 km , as well as precipitation type and intensity .",
+          "label": "neutral",
+          "similarite": 0.299
+        },
+        {
+          "num": 5,
+          "id": "3545",
+          "sentence": "Coffee will be served starting at 14:30 EET as well as after the event .",
+          "label": "neutral",
+          "similarite": 0.283
+        },
+        {
+          "num": 6,
+          "id": "3400",
+          "sentence": "The world of glass is coming to Egypt and we invite Visitors from all around the world to attend Glass World Exhibition 2009 , Register Now at www.glassworldex.com",
+          "label": "neutral",
+          "similarite": 0.27
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "seuil",
+      "type": "hors_sujet"
+    },
+    {
+      "question": "Donne-moi une recette de tajine au poulet.",
+      "sources": [
+        {
+          "num": 1,
+          "id": "4478",
+          "sentence": "`` We love Activision 's fresh , colorful approach to Rapala : We Fish , '' said Kelly Brockpahler , Rapala .",
+          "label": "positive",
+          "similarite": 0.359
+        },
+        {
+          "num": 2,
+          "id": "4309",
+          "sentence": "HK Ruokatalo produces many turkey products , such as cold cuts .",
+          "label": "neutral",
+          "similarite": 0.356
+        },
+        {
+          "num": 3,
+          "id": "2756",
+          "sentence": "According to L+ñnnen Tehtaat 's CEO Matti Karppinen , the company aims to deliver fish products to its customers a day earlier than it currently does .",
+          "label": "neutral",
+          "similarite": 0.325
+        },
+        {
+          "num": 4,
+          "id": "2369",
+          "sentence": "Finnish food industry company L+ñnnen Tehtaat is planning changes to its fish product business .",
+          "label": "neutral",
+          "similarite": 0.322
+        },
+        {
+          "num": 5,
+          "id": "921",
+          "sentence": "`` Consumers have very well received our packed fresh meat .",
+          "label": "positive",
+          "similarite": 0.317
+        },
+        {
+          "num": 6,
+          "id": "1817",
+          "sentence": "Tip of the week Panfish like bluegills are great fun to catch , especially for children new to fishing .",
+          "label": "neutral",
+          "similarite": 0.313
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "seuil",
+      "type": "hors_sujet"
+    },
+    {
+      "question": "Qui a écrit Les Misérables ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "1434",
+          "sentence": "The writing and publication of Lemmink+ñinen -¦ s history is a continuation of earlier collaboration between Antti Tuuri and the company .",
+          "label": "neutral",
+          "similarite": 0.401
+        },
+        {
+          "num": 2,
+          "id": "1008",
+          "sentence": "`` Thanks to my Nokia and Lulu , I am now proud to be a published His novel can be found here .",
+          "label": "neutral",
+          "similarite": 0.381
+        },
+        {
+          "num": 3,
+          "id": "1900",
+          "sentence": "LIGHTS OUT Before curfew , curl up with the latest bestseller and treat your eyes to the perfect reading light from Luceplan .",
+          "label": "neutral",
+          "similarite": 0.378
+        },
+        {
+          "num": 4,
+          "id": "4514",
+          "sentence": "1 Block lamp Harri Koskinen 's light was introduced in 1996 and has been a bestseller ever since .",
+          "label": "positive",
+          "similarite": 0.289
+        },
+        {
+          "num": 5,
+          "id": "2546",
+          "sentence": "Published by Globes online , Israel business news - www.globes-online.com - on November 16 , 2009 -® Copyright of Globes Publisher Itonut 1983 Ltd. 2009",
+          "label": "neutral",
+          "similarite": 0.263
+        },
+        {
+          "num": 6,
+          "id": "3972",
+          "sentence": "Why not subscribe to the magazine ?",
+          "label": "neutral",
+          "similarite": 0.256
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "seuil",
+      "type": "hors_sujet"
+    },
+    {
+      "question": "Quel est le meilleur moment pour planter des tomates ?",
+      "sources": [
+        {
+          "num": 1,
+          "id": "1835",
+          "sentence": "Community gardening has become a popular activity , especially to raise vegetables .",
+          "label": "neutral",
+          "similarite": 0.439
+        },
+        {
+          "num": 2,
+          "id": "1003",
+          "sentence": "Once your plants are in the ground they will continue to grow , but the success of any garden lies in how well it 's maintained .",
+          "label": "neutral",
+          "similarite": 0.389
+        },
+        {
+          "num": 3,
+          "id": "3879",
+          "sentence": "The plant is scheduled for completion in late February 2007 with hand over of some areas in January Two other suppliers of Nokia - Aspocomp Group Oyj and Perlos - have announced their plans to establish plants within the Nokia complex Together , they will invest Rs 365 crore .",
+          "label": "neutral",
+          "similarite": 0.379
+        },
+        {
+          "num": 4,
+          "id": "983",
+          "sentence": "The launch of the plant in June went well , and it has been producing the advanced fuel for a couple of weeks .",
+          "label": "positive",
+          "similarite": 0.358
+        },
+        {
+          "num": 5,
+          "id": "3449",
+          "sentence": "With the U.S. Federal Government putting a stake in the ground , vendors - and their customers - are focused on meeting the deadline .",
+          "label": "neutral",
+          "similarite": 0.348
+        },
+        {
+          "num": 6,
+          "id": "3161",
+          "sentence": "The biggest sellers in the chain 's supermarkets in Finland are organic Pirkka tomatoes , carrots , eggs , and meat products .",
+          "label": "neutral",
+          "similarite": 0.321
+        }
+      ],
+      "answer": "Je ne trouve pas cette information dans les sources.",
+      "citations_valides": [],
+      "citations_invalides": [],
+      "overall_sentiment": null,
+      "nombres_absents": [],
+      "refus": "seuil",
+      "type": "hors_sujet"
+    }
+  ]
+}

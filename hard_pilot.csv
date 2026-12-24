@@ -1,0 +1,26 @@
+category,label,sentence
+negation,negative,The company did not meet analysts' expectations for the quarter.
+negation,positive,Operating profit was not as weak as the market had feared.
+negation,negative,Management no longer expects any growth in net sales this year.
+negation,positive,The group reported no impairment charges and no new debt in 2024.
+negation,negative,The board said the dividend will not be paid for the financial year.
+contraste,negative,"Sales rose slightly, but operating profit fell by 40 percent."
+contraste,positive,"Despite a difficult market, the company increased its net profit by 18 percent."
+contraste,negative,"The order book looks healthy, although the company issued a profit warning."
+contraste,positive,"Although revenue was flat, the operating margin improved sharply."
+contraste,negative,"The new contract is welcome, yet full-year guidance was cut."
+jargon,positive,The company's net loss narrowed to EUR 2.1 mn from EUR 9.8 mn a year earlier.
+jargon,negative,Moody's downgraded the bank's credit rating to junk status.
+jargon,positive,The firm managed to reduce its net debt by half during the year.
+jargon,negative,The company announced temporary layoffs affecting 300 employees.
+jargon,positive,Rating agency S&P upgraded the outlook to stable from negative.
+chiffres,positive,Net sales totalled EUR 120 mn compared with EUR 95 mn in the previous year.
+chiffres,negative,Operating profit was EUR 3.2 mn compared with EUR 7.5 mn in the corresponding period.
+chiffres,positive,Earnings per share were EUR 0.45 versus EUR 0.12 a year ago.
+chiffres,negative,The order intake amounted to EUR 40 mn against EUR 61 mn in 2023.
+chiffres,positive,Operating margin rose to 12.4 percent from 8.1 percent.
+neutre_piege,neutral,The company will publish its interim report on losses and risks on 25 April.
+neutre_piege,neutral,The seminar will discuss how firms can survive a severe crisis.
+neutre_piege,neutral,"The bank's head of risk, a specialist in bad debt, will join the board."
+neutre_piege,neutral,The plant produces fire safety equipment and emergency lighting.
+neutre_piege,neutral,"The record date for the dividend is 3 May, the company said."

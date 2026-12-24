@@ -1,0 +1,703 @@
+{
+  "split": {
+    "train": 3386,
+    "val": 726,
+    "test": 726
+  },
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 42
+  },
+  "meilleur_modele": "FinBERT",
+  "models": {
+    "Classe majoritaire": {
+      "f1_macro": 0.24834341688274272,
+      "accuracy": 0.59366391184573,
+      "ic95_f1": [
+        0.23796870386772953,
+        0.2578828828828829
+      ],
+      "confusion": [
+        [
+          0,
+          91,
+          0
+        ],
+        [
+          0,
+          431,
+          0
+        ],
+        [
+          0,
+          204,
+          0
+        ]
+      ],
+      "hard": {
+        "correct": 5,
+        "total": 25,
+        "par_categorie": {
+          "negation": 0,
+          "contraste": 0,
+          "jargon": 0,
+          "chiffres": 0,
+          "neutre_piege": 5
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "classe": "neutral"
+      },
+      "secondes_test": 2.9
+    },
+    "VADER": {
+      "f1_macro": 0.47105617992862364,
+      "accuracy": 0.5922865013774105,
+      "ic95_f1": [
+        0.4302072667045415,
+        0.511158856097034
+      ],
+      "confusion": [
+        [
+          13,
+          53,
+          25
+        ],
+        [
+          6,
+          298,
+          127
+        ],
+        [
+          10,
+          75,
+          119
+        ]
+      ],
+      "hard": {
+        "correct": 4,
+        "total": 25,
+        "par_categorie": {
+          "negation": 0,
+          "contraste": 2,
+          "jargon": 0,
+          "chiffres": 0,
+          "neutre_piege": 2
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "seuil": 0.3
+      },
+      "secondes_test": 2.6,
+      "hard_genere": {
+        "correct": 38,
+        "total": 100,
+        "par_categorie": {
+          "negation": 10,
+          "comparatif": 6,
+          "chiffres": 7,
+          "prudence": 10,
+          "sarcasme": 5
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "TextBlob": {
+      "f1_macro": 0.4581986259850475,
+      "accuracy": 0.5082644628099173,
+      "ic95_f1": [
+        0.41627331936764184,
+        0.5001091476722103
+      ],
+      "confusion": [
+        [
+          36,
+          40,
+          15
+        ],
+        [
+          53,
+          241,
+          137
+        ],
+        [
+          16,
+          96,
+          92
+        ]
+      ],
+      "hard": {
+        "correct": 5,
+        "total": 25,
+        "par_categorie": {
+          "negation": 0,
+          "contraste": 0,
+          "jargon": 0,
+          "chiffres": 1,
+          "neutre_piege": 4
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "seuil": 0.0
+      },
+      "secondes_test": 2.9,
+      "hard_genere": {
+        "correct": 46,
+        "total": 100,
+        "par_categorie": {
+          "negation": 15,
+          "comparatif": 6,
+          "chiffres": 7,
+          "prudence": 8,
+          "sarcasme": 10
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "Loughran-McDonald": {
+      "f1_macro": 0.46029694780153174,
+      "accuracy": 0.568870523415978,
+      "ic95_f1": [
+        0.4190108708494288,
+        0.5036609698121886
+      ],
+      "confusion": [
+        [
+          31,
+          41,
+          19
+        ],
+        [
+          58,
+          316,
+          57
+        ],
+        [
+          32,
+          106,
+          66
+        ]
+      ],
+      "hard": {
+        "correct": 5,
+        "total": 25,
+        "par_categorie": {
+          "negation": 0,
+          "contraste": 2,
+          "jargon": 2,
+          "chiffres": 0,
+          "neutre_piege": 1
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "seuil": 0.0
+      },
+      "secondes_test": 2.8,
+      "hard_genere": {
+        "correct": 40,
+        "total": 100,
+        "par_categorie": {
+          "negation": 11,
+          "comparatif": 9,
+          "chiffres": 8,
+          "prudence": 8,
+          "sarcasme": 4
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "Naive Bayes (main)": {
+      "f1_macro": 0.6707922317673405,
+      "accuracy": 0.7203856749311295,
+      "ic95_f1": [
+        0.6282976605507108,
+        0.7083820247485989
+      ],
+      "confusion": [
+        [
+          57,
+          19,
+          15
+        ],
+        [
+          15,
+          361,
+          55
+        ],
+        [
+          11,
+          88,
+          105
+        ]
+      ],
+      "hard": {
+        "correct": 14,
+        "total": 25,
+        "par_categorie": {
+          "negation": 0,
+          "contraste": 2,
+          "jargon": 4,
+          "chiffres": 3,
+          "neutre_piege": 5
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "alpha": 0.5,
+        "identique_a_sklearn": true
+      },
+      "secondes_test": 3.4,
+      "hard_genere": {
+        "correct": 43,
+        "total": 100,
+        "par_categorie": {
+          "negation": 3,
+          "comparatif": 13,
+          "chiffres": 13,
+          "prudence": 12,
+          "sarcasme": 2
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "TF-IDF + Rég. logistique": {
+      "f1_macro": 0.7562343974403442,
+      "accuracy": 0.790633608815427,
+      "ic95_f1": [
+        0.716730482662592,
+        0.7912937405023135
+      ],
+      "confusion": [
+        [
+          60,
+          16,
+          15
+        ],
+        [
+          9,
+          374,
+          48
+        ],
+        [
+          4,
+          60,
+          140
+        ]
+      ],
+      "hard": {
+        "correct": 16,
+        "total": 25,
+        "par_categorie": {
+          "negation": 0,
+          "contraste": 2,
+          "jargon": 4,
+          "chiffres": 5,
+          "neutre_piege": 5
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "C": 100
+      },
+      "secondes_test": 3.0,
+      "hard_genere": {
+        "correct": 36,
+        "total": 100,
+        "par_categorie": {
+          "negation": 1,
+          "comparatif": 10,
+          "chiffres": 12,
+          "prudence": 11,
+          "sarcasme": 2
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "FinBERT": {
+      "f1_macro": 0.8820421813771366,
+      "accuracy": 0.8898071625344353,
+      "ic95_f1": [
+        0.8552755985253977,
+        0.908306020666476
+      ],
+      "confusion": [
+        [
+          87,
+          3,
+          1
+        ],
+        [
+          16,
+          374,
+          41
+        ],
+        [
+          4,
+          15,
+          185
+        ]
+      ],
+      "hard": {
+        "correct": 17,
+        "total": 25,
+        "par_categorie": {
+          "negation": 1,
+          "contraste": 4,
+          "jargon": 5,
+          "chiffres": 2,
+          "neutre_piege": 5
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "modele": "ProsusAI/finbert",
+        "device": "cuda"
+      },
+      "secondes_test": 17.0,
+      "hard_genere": {
+        "correct": 63,
+        "total": 100,
+        "par_categorie": {
+          "negation": 15,
+          "comparatif": 15,
+          "chiffres": 12,
+          "prudence": 12,
+          "sarcasme": 9
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "DistilRoBERTa fine-tuné": {
+      "f1_macro": 0.8457245094120558,
+      "accuracy": 0.8581267217630854,
+      "ic95_f1": [
+        0.8163420166087549,
+        0.8743363578037451
+      ],
+      "confusion": [
+        [
+          84,
+          5,
+          2
+        ],
+        [
+          18,
+          368,
+          45
+        ],
+        [
+          7,
+          26,
+          171
+        ]
+      ],
+      "hard": {
+        "correct": 20,
+        "total": 25,
+        "par_categorie": {
+          "negation": 3,
+          "contraste": 4,
+          "jargon": 5,
+          "chiffres": 3,
+          "neutre_piege": 5
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "modele": "distilroberta-base",
+        "device": "cuda",
+        "epoques": 3,
+        "meilleure_epoque": 2,
+        "f1_val": 0.8435,
+        "lr": 2e-05,
+        "batch_size": 16
+      },
+      "secondes_test": 10.7,
+      "hard_genere": {
+        "correct": 70,
+        "total": 100,
+        "par_categorie": {
+          "negation": 15,
+          "comparatif": 16,
+          "chiffres": 14,
+          "prudence": 14,
+          "sarcasme": 11
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "LLM qwen2.5:3b (zero-shot)": {
+      "f1_macro": 0.7508495715133847,
+      "accuracy": 0.7369146005509641,
+      "ic95_f1": [
+        0.7187409983317073,
+        0.7840258874241116
+      ],
+      "confusion": [
+        [
+          89,
+          1,
+          1
+        ],
+        [
+          35,
+          272,
+          124
+        ],
+        [
+          3,
+          27,
+          174
+        ]
+      ],
+      "hard": {
+        "correct": 23,
+        "total": 25,
+        "par_categorie": {
+          "negation": 4,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 4
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "mode": "zero-shot",
+        "modele": "qwen2.5:3b"
+      },
+      "secondes_test": 1945.6,
+      "llm_stats_test": {
+        "n": 726,
+        "json_valide_1er_essai_pct": 100.0,
+        "repli_neutre": 0,
+        "trigger_words_presents_pct": 91.32231404958677,
+        "latence_moyenne_s": 2.59
+      },
+      "hard_genere": {
+        "correct": 74,
+        "total": 100,
+        "par_categorie": {
+          "negation": 19,
+          "comparatif": 17,
+          "chiffres": 14,
+          "prudence": 14,
+          "sarcasme": 10
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    },
+    "LLM qwen2.5:3b (few-shot)": {
+      "f1_macro": 0.6795121083122618,
+      "accuracy": 0.628099173553719,
+      "ic95_f1": [
+        0.6459073422241455,
+        0.711657952812247
+      ],
+      "confusion": [
+        [
+          85,
+          3,
+          3
+        ],
+        [
+          23,
+          179,
+          229
+        ],
+        [
+          0,
+          12,
+          192
+        ]
+      ],
+      "hard": {
+        "correct": 22,
+        "total": 25,
+        "par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 4,
+          "neutre_piege": 3
+        },
+        "total_par_categorie": {
+          "negation": 5,
+          "contraste": 5,
+          "jargon": 5,
+          "chiffres": 5,
+          "neutre_piege": 5
+        }
+      },
+      "params": {
+        "mode": "few-shot",
+        "modele": "qwen2.5:3b"
+      },
+      "secondes_test": 2364.7,
+      "llm_stats_test": {
+        "n": 726,
+        "json_valide_1er_essai_pct": 100.0,
+        "repli_neutre": 0,
+        "trigger_words_presents_pct": 95.45454545454545,
+        "latence_moyenne_s": 3.15
+      },
+      "hard_genere": {
+        "correct": 73,
+        "total": 100,
+        "par_categorie": {
+          "negation": 19,
+          "comparatif": 17,
+          "chiffres": 14,
+          "prudence": 11,
+          "sarcasme": 12
+        },
+        "total_par_categorie": {
+          "negation": 20,
+          "comparatif": 20,
+          "chiffres": 20,
+          "prudence": 20,
+          "sarcasme": 20
+        },
+        "statut": "non validé"
+      }
+    }
+  },
+  "genai": {
+    "generateur": {
+      "proposes": 100,
+      "doublons": 0,
+      "trop_proches_du_train": 0,
+      "gardes": 100
+    },
+    "rag": {
+      "seuil": 0.5,
+      "questions_corpus": 15,
+      "questions_corpus_repondues": 11,
+      "reponses_avec_citation_valide_pct": 100.0,
+      "citations_total": 14,
+      "citations_valides_pct": 100.0,
+      "reponses_nombres_verifies_pct": 100.0,
+      "questions_hors_sujet": 5,
+      "hors_sujet_refusees_pct": 100.0
+    },
+    "rapports": {
+      "entreprises": 10,
+      "rapports_verifies": 8,
+      "rapports_verifies_pct": 80.0
+    }
+  }
+}
