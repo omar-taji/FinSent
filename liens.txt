@@ -1,0 +1,8 @@
+FinSent - 5IIR IA & Data, classe G4, groupe de projet 2
+Omar Taji, Mehdi Elazzouzi
+
+Vidéo de démonstration :
+https://drive.google.com/file/d/1xwX14V2NaFY0QCYz0EUpaepCdKF81zFI/view?usp=drive_link
+
+Code source (GitHub) :
+https://github.com/omar-taji/FinSent

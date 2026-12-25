@@ -1,8 +1,8 @@
 # FinSent : analyse de sentiment de titres financiers et assistant GenAI
 
-**Membres du groupe :** Omar Taji, Mehdi Elazzouzi – 5IIR IA & Data, groupe 4
+**Membres du groupe :** Omar Taji, Mehdi Elazzouzi – 5IIR IA & Data, classe G4, groupe de projet 2
 
-Lien de la vidéo de démonstration : [à compléter]
+Lien de la vidéo de démonstration : https://drive.google.com/file/d/1xwX14V2NaFY0QCYz0EUpaepCdKF81zFI/view?usp=drive_link
 
 > Projet scolaire. Pas un conseil en investissement.
 
@@ -150,6 +150,7 @@ enregistrer, puis cliquer sur « Réévaluer ».
 
 ```
 README.md                    ce fichier
+liens.txt                    liens de la vidéo et du dépôt GitHub
 requirements.txt             bibliothèques Python
 Sentences_50Agree.txt        corpus Financial PhraseBank (phrase@label)
 hard_pilot.csv               25 phrases difficiles écrites pour le projet
